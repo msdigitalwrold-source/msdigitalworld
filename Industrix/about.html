@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Hotel Sai Swastik</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png"
+        href="data:image/png;base64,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">
+    <link rel="shortcut icon"
+        href="data:image/png;base64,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">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css?v=about-sections-6" rel="stylesheet">
+</head>
+
+<body class="about-page">
+    <div class="container-xxl bg-white p-0">
+        <!-- Spinner Start -->
+        <div id="spinner"
+            class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+        <!-- Shared navbar -->
+<div data-shared-navbar></div>
+
+
+        <!-- Page Header Start -->
+        <div class="container-fluid page-header mb-5 p-0"
+            style="background-image: url('img/39.webp'); min-height: 500px;">
+            <div class="container-fluid page-header-inner d-flex align-items-center"
+                style="min-height: 500px; background: rgba(15, 23, 43, .48);">
+                <div class="container text-center">
+                    <h1 class="display-3 text-white mb-3 animated slideInDown">About Us</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center text-uppercase">
+                            <li class="breadcrumb-item"><a href="#">Home</a></li>
+                            <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                            <li class="breadcrumb-item text-white active" aria-current="page">About</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <!-- Page Header End -->
+
+
+        <!-- About Start -->
+        <div class="container-xxl py-5" id="about">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-12">
+                        <div class="d-flex justify-content-center mb-3">
+                            <h6 class="section-title text-center text-primary text-uppercase">About Us</h6>
+                        </div>
+                        <h1 class="mb-4 text-center" aria-label="Welcome to Hotel Sai Swastik">
+                            Welcome To <span class="about-rotating-word text-primary text-uppercase"
+                                aria-hidden="true">Comfort</span>
+                            <span class="visually-hidden">Hotel Sai Swastik</span>
+                        </h1>
+                        <p class="about-description about-page-copy mb-3">Welcome to Hotel Sai Swastik, where
+                            <strong>comfort, warmth, and hospitality</strong> come together to create a memorable stay.
+                            Located in the <u>holy city of Puri</u>, our hotel offers a welcoming atmosphere,
+                            comfortable rooms, modern amenities, and attentive service for every guest. Whether you are
+                            visiting for the divine blessings of Lord Jagannath, exploring Puri’s <u>beautiful
+                                beaches</u>, or enjoying a relaxing holiday with family, we ensure a pleasant and
+                            convenient experience. From our welcoming reception to thoughtfully maintained rooms, every
+                            detail reflects our commitment to your comfort. Experience warm hospitality, peaceful
+                            surroundings, and memorable moments at Hotel Sai Swastik—your <strong>home away from
+                                home</strong> in Puri. Our spacious rooms are designed for comfort and convenience, with
+                            essential amenities for a relaxing stay. Guests can also enjoy personalized assistance for
+                            local travel, temple visits, beach outings, and sightseeing. At Hotel Sai Swastik, every
+                            guest is welcomed with genuine care and warm hospitality throughout their Puri journey.
+                        </p>
+                        <p class="about-description about-page-copy mb-3">Discover the charm of Puri with convenient
+                            sightseeing, <strong>special Jagannath Temple darshan</strong>, <u>scooter rentals</u>, and
+                            relaxing stays. Our friendly team ensures a <strong>smooth, enjoyable, and memorable
+                                experience</strong>. Whether you seek a peaceful family holiday, a spiritual Jagannath
+                            darshan, or a quiet beach break, our team is ready to help. From room selection and check-in
+                            assistance to local travel guidance and sightseeing plans, we aim to make every part of your
+                            Puri stay simple, comfortable, and memorable for all guests, throughout every moment of your
+                            Puri visit today.</p>
+                        <div class="about-stats-grid pb-4">
+                            <div class="about-counter-card wow fadeIn" data-wow-delay="0.1s">
+                                <div class="about-counter-icon"><i class="fa fa-users"></i></div>
+                                <div class="about-counter-num"><span data-toggle="counter-up">5000</span><span
+                                        class="counter-plus">+</span></div>
+                                <p class="about-counter-label">Happy Clients</p>
+                            </div>
+                            <div class="about-counter-card wow fadeIn" data-wow-delay="0.2s">
+                                <div class="about-counter-icon"><i class="fa fa-star"></i></div>
+                                <div class="about-counter-num"><span data-toggle="counter-up">100</span><span
+                                        class="counter-plus">%</span></div>
+                                <p class="about-counter-label">Guest Satisfaction</p>
+                            </div>
+                            <div class="about-counter-card wow fadeIn" data-wow-delay="0.3s">
+                                <div class="about-counter-icon"><i class="fa fa-hotel"></i></div>
+                                <div class="about-counter-num"><span data-toggle="counter-up">40</span><span
+                                        class="counter-plus">+</span></div>
+                                <p class="about-counter-label">Luxury Rooms</p>
+                            </div>
+                            <div class="about-counter-card wow fadeIn" data-wow-delay="0.4s">
+                                <div class="about-counter-icon"><i class="fa fa-award"></i></div>
+                                <div class="about-counter-num"><span data-toggle="counter-up">5</span><span
+                                        class="counter-plus">+</span></div>
+                                <p class="about-counter-label">Years of Service</p>
+                            </div>
+                            <div class="about-counter-card wow fadeIn" data-wow-delay="0.5s">
+                                <div class="about-counter-icon"><i class="fa fa-map-marker-alt"></i></div>
+                                <div class="about-counter-num">Puri</div>
+                                <p class="about-counter-label">Prime Location</p>
+                            </div>
+                            <div class="about-counter-card wow fadeIn" data-wow-delay="0.6s">
+                                <div class="about-counter-icon"><i class="fa fa-headset"></i></div>
+                                <div class="about-counter-num">24/7</div>
+                                <p class="about-counter-label">Guest Support</p>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-center mt-3">
+                            <a class="btn-about-explore" href="room.html">
+                                <span>Explore More</span>
+                                <i class="fa fa-arrow-right ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+        <!-- Our Story Start -->
+        <div class="container-xxl py-5 our-story-section">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.1s">
+                        <div class="our-story-image-wrap">
+                            <img src="img/4.webp" alt="Hotel Sai Swastik exterior" class="img-fluid w-100">
+                        </div>
+                    </div>
+                    <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.2s">
+                        <h6 class="section-title text-primary text-uppercase mb-3">Our Story</h6>
+                        <h2 class="mb-4">A Warm Welcome in the Heart of Puri</h2>
+                        <p class="text-body mb-3">Hotel Sai Swastik began with a simple promise: to give every guest a
+                            peaceful stay, genuine care, and the comfort of feeling at home. From our early days, we
+                            have welcomed families, pilgrims, couples, and travellers seeking a memorable experience in
+                            Puri.</p>
+                        <p class="text-body mb-4">Today, we continue to grow through thoughtful hospitality, comfortable
+                            rooms, friendly service, and local support for temple darshan, sightseeing, and travel. Our
+                            team is always ready to make your visit simple, pleasant, and memorable.</p>
+                        <div class="our-story-actions d-flex flex-wrap justify-content-center gap-3">
+                            <a href="room.html" class="btn btn-primary py-3 px-4">Explore Rooms</a>
+                            <a href="contact.html" class="btn btn-outline-primary py-3 px-4">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Our Story End -->
+
+        <!-- More About Us Start -->
+        <div class="container-xxl py-5 our-story-section our-story-section-alt">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 wow fadeInLeft" data-wow-delay="0.1s">
+                        <h6 class="section-title text-primary text-uppercase mb-3">Why Choose Us</h6>
+                        <h2 class="mb-4">Comfort, Service and Local Experiences</h2>
+                        <p class="text-body mb-3">We make every stay more convenient with clean rooms, attentive
+                            service, and useful assistance throughout your Puri visit.</p>
+                        <p class="text-body mb-4">Our team can help you plan Jagannath Temple darshan, nearby
+                            sightseeing, beach visits, scooter rentals, and comfortable family stays.</p>
+                        <div class="our-story-values d-flex flex-wrap gap-3 mb-4">
+                            <span><i class="fa fa-check text-primary me-2"></i>Warm Hospitality</span>
+                            <span><i class="fa fa-check text-primary me-2"></i>Comfortable Stays</span>
+                            <span><i class="fa fa-check text-primary me-2"></i>Personal Service</span>
+                            <span><i class="fa fa-check text-primary me-2"></i>Local Tour Assistance</span>
+                        </div>
+                        <div class="our-story-actions d-flex flex-wrap justify-content-center gap-3">
+                            <a href="room.html" class="btn btn-primary py-3 px-4">Explore Rooms</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 wow fadeInRight" data-wow-delay="0.2s">
+                        <div class="our-story-image-wrap">
+                            <img src="img/14.webp" alt="Hotel Sai Swastik at night" class="img-fluid w-100">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- More About Us End -->
+
+        <!-- Booking CTA Start -->
+        <section class="about-booking-banner wow fadeIn" data-wow-delay="0.1s">
+            <div class="container">
+                <div class="about-booking-banner-inner">
+                    <div>
+                        <h2>Experience Comfort. Plan Your Puri Stay.</h2>
+                        <p>Discover warm hospitality, peaceful surroundings and memorable moments at Hotel Sai Swastik.
+                        </p>
+                    </div>
+                    <a href="https://saiswastikpalace.pripgo.com/" target="_blank" rel="noopener"
+                        class="about-booking-button">
+                        Book Now <i class="fa fa-arrow-right ms-2"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Booking CTA End -->
+
+        <!-- Shared footer -->
+<div data-shared-footer></div>
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+        <!-- Floating Contact (Call & WhatsApp) -->
+        <div class="floating-contact-buttons">
+            <a href="tel:+918280580504" class="floating-btn btn-call" title="Call Us">
+                <i class="fa fa-phone-alt"></i>
+            </a>
+            <a href="https://wa.me/919090773076" target="_blank" rel="noopener" class="floating-btn btn-whatsapp"
+                title="WhatsApp Us">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <script>
+        (function () {
+            var wordElement = document.querySelector('.about-rotating-word');
+            var words = ['Comfort', 'Luxury', 'Hospitality', 'Peace', 'Memories'];
+            var wordIndex = 0;
+            var characterIndex = words[0].length;
+            var deleting = true;
+
+            if (!wordElement) {
+                return;
+            }
+
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                return;
+            }
+
+            function animateWord() {
+                var word = words[wordIndex];
+
+                if (deleting) {
+                    characterIndex--;
+                    wordElement.textContent = word.substring(0, characterIndex);
+                    if (characterIndex === 0) {
+                        deleting = false;
+                        wordIndex = (wordIndex + 1) % words.length;
+                    }
+                    window.setTimeout(animateWord, 65);
+                    return;
+                }
+
+                word = words[wordIndex];
+                characterIndex++;
+                wordElement.textContent = word.substring(0, characterIndex);
+                if (characterIndex === word.length) {
+                    deleting = true;
+                    window.setTimeout(animateWord, 1400);
+                    return;
+                }
+                window.setTimeout(animateWord, 105);
+            }
+
+            window.setTimeout(animateWord, 1500);
+        })();
+    </script>
+    <script>
+        (function () {
+            var sections = document.querySelectorAll('.nearby-distance-section');
+            if (!sections.length || !('IntersectionObserver' in window)) {
+                return;
+            }
+
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                return;
+            }
+
+            document.documentElement.classList.add('distance-motion-ready');
+            document.documentElement.classList.add('distance-snap-ready');
+            var observer = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.25 });
+
+            Array.prototype.forEach.call(sections, function (section) {
+                observer.observe(section);
+            });
+        })();
+    </script>
+    <!-- Offcanvas Sidebar Menu (Black & White Theme) -->
+    <div class="offcanvas offcanvas-end offcanvas-luxury p-3" tabindex="-1" id="sidebarMenu"
+        aria-labelledby="sidebarMenuLabel">
+        <div class="offcanvas-header border-bottom border-secondary pb-3">
+            <div class="d-flex align-items-center">
+                <img src="img/Logo/Logo.jpg" alt="Logo" class="img-fluid rounded me-2" style="max-height: 40px;">
+                <h5 class="offcanvas-title text-white fw-bold m-0" id="sidebarMenuLabel">Sai Swastik</h5>
+            </div>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body pt-4 d-flex flex-column justify-content-between">
+            <div class="d-flex flex-column gap-2">
+                <a href="index.html" class="offcanvas-menu-link"><i class="fa fa-home me-2"></i> Home</a>
+                <a href="about.html" class="offcanvas-menu-link"><i class="fa fa-info-circle me-2"></i> About Us</a>
+                <a href="room.html" class="offcanvas-menu-link"><i class="fa fa-bed me-2"></i> Our Rooms</a>
+                <a href="service.html" class="offcanvas-menu-link"><i class="fa fa-concierge-bell me-2"></i>
+                    Services</a>
+                <a href="booking.html" class="offcanvas-menu-link"><i class="fa fa-calendar-check me-2"></i> Booking</a>
+                <a href="team.html" class="offcanvas-menu-link"><i class="fa fa-users me-2"></i> Our Team</a>
+                <a href="testimonial.html" class="offcanvas-menu-link"><i class="fa fa-comments me-2"></i>
+                    Testimonials</a>
+                <a href="contact.html" class="offcanvas-menu-link"><i class="fa fa-envelope me-2"></i> Contact Us</a>
+            </div>
+            <div class="pt-4 border-top border-secondary">
+                <p class="text-white-50 small mb-2">
+                    <a class="text-white-50 text-decoration-none" href="tel:+918280580504">
+                        <i class="fa fa-phone-alt me-2 text-white"></i>+91 8280580504
+                    </a>
+                </p>
+                <p class="text-white-50 small mb-3">
+                    <a class="text-white-50 text-decoration-none" href="mailto:puri2024@saiswastik.com">
+                        <i class="fa fa-envelope me-2 text-white"></i>puri2024@saiswastik.com
+                    </a>
+                </p>
+                <a href="https://saiswastikpalace.pripgo.com/" target="_blank" rel="noopener"
+                    class="btn btn-light w-100 fw-bold py-2">
+                    <i class="fa fa-bolt me-2"></i> Direct Booking
+                </a>
+            </div>
+        </div>
+    </div>
+<script src="js/navbar-loader.js" defer></script>
+<script src="js/footer-loader.js" defer></script>
+</body>
+
+</html>

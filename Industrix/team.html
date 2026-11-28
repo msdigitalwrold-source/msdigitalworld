@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Hotel Sai Swastik</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="data:image/png;base64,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">
+    <link rel="shortcut icon" href="data:image/png;base64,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">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">  
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container-xxl bg-white p-0">
+        <!-- Spinner Start -->
+        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div>
+        <!-- Spinner End -->
+
+        <!-- Shared navbar -->
+<div data-shared-navbar></div>
+
+
+        <!-- Page Header Start -->
+        <div class="container-fluid page-header mb-5 p-0" style="background-image: url(img/carousel-1.jpg);">
+            <div class="container-fluid page-header-inner py-5">
+                <div class="container text-center pb-5">
+                    <h1 class="display-3 text-white mb-3 animated slideInDown">Our Team</h1>
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb justify-content-center text-uppercase">
+                            <li class="breadcrumb-item"><a href="#">Home</a></li>
+                            <li class="breadcrumb-item"><a href="#">Pages</a></li>
+                            <li class="breadcrumb-item text-white active" aria-current="page">Our Team</li>
+                        </ol>
+                    </nav>
+                </div>
+            </div>
+        </div>
+        <!-- Page Header End -->
+
+
+        <!-- Booking Start -->
+        <div class="container-fluid booking pb-5 wow fadeIn" data-wow-delay="0.1s">
+            <div class="container">
+                <div class="bg-white shadow" style="padding: 35px;">
+                    <div class="row g-2">
+                        <div class="col-md-10">
+                            <div class="row g-2">
+                                <div class="col-md-3">
+                                    <div class="date" id="date1" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input"
+                                            placeholder="Check in" data-target="#date1" data-toggle="datetimepicker" />
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <div class="date" id="date2" data-target-input="nearest">
+                                        <input type="text" class="form-control datetimepicker-input" placeholder="Check out" data-target="#date2" data-toggle="datetimepicker"/>
+                                    </div>
+                                </div>
+                                <div class="col-md-3">
+                                    <select class="form-select">
+                                        <option selected>Adult</option>
+                                        <option value="1">Adult 1</option>
+                                        <option value="2">Adult 2</option>
+                                        <option value="3">Adult 3</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-3">
+                                    <select class="form-select">
+                                        <option selected>Child</option>
+                                        <option value="1">Child 1</option>
+                                        <option value="2">Child 2</option>
+                                        <option value="3">Child 3</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-2">
+                            <button class="btn btn-primary w-100">Submit</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Booking End -->
+
+
+        <!-- Team Start -->
+        <div class="container-xxl py-5">
+            <div class="container">
+                <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                    <h6 class="section-title text-center text-primary text-uppercase">Our Team</h6>
+                    <h1 class="mb-5">Explore Our <span class="text-primary text-uppercase">Staffs</span></h1>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="rounded shadow overflow-hidden">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/team-1.jpg" alt="">
+                                <div class="position-absolute start-50 top-100 translate-middle d-flex align-items-center">
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="text-center p-4 mt-3">
+                                <h5 class="fw-bold mb-0">Full Name</h5>
+                                <small>Designation</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="rounded shadow overflow-hidden">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/team-2.jpg" alt="">
+                                <div class="position-absolute start-50 top-100 translate-middle d-flex align-items-center">
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="text-center p-4 mt-3">
+                                <h5 class="fw-bold mb-0">Full Name</h5>
+                                <small>Designation</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="rounded shadow overflow-hidden">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/team-3.jpg" alt="">
+                                <div class="position-absolute start-50 top-100 translate-middle d-flex align-items-center">
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="text-center p-4 mt-3">
+                                <h5 class="fw-bold mb-0">Full Name</h5>
+                                <small>Designation</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="rounded shadow overflow-hidden">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/team-4.jpg" alt="">
+                                <div class="position-absolute start-50 top-100 translate-middle d-flex align-items-center">
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="text-center p-4 mt-3">
+                                <h5 class="fw-bold mb-0">Full Name</h5>
+                                <small>Designation</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="rounded shadow overflow-hidden">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/team-2.jpg" alt="">
+                                <div class="position-absolute start-50 top-100 translate-middle d-flex align-items-center">
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="text-center p-4 mt-3">
+                                <h5 class="fw-bold mb-0">Full Name</h5>
+                                <small>Designation</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="rounded shadow overflow-hidden">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/team-3.jpg" alt="">
+                                <div class="position-absolute start-50 top-100 translate-middle d-flex align-items-center">
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="text-center p-4 mt-3">
+                                <h5 class="fw-bold mb-0">Full Name</h5>
+                                <small>Designation</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="rounded shadow overflow-hidden">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/team-4.jpg" alt="">
+                                <div class="position-absolute start-50 top-100 translate-middle d-flex align-items-center">
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="text-center p-4 mt-3">
+                                <h5 class="fw-bold mb-0">Full Name</h5>
+                                <small>Designation</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                        <div class="rounded shadow overflow-hidden">
+                            <div class="position-relative">
+                                <img class="img-fluid" src="img/team-1.jpg" alt="">
+                                <div class="position-absolute start-50 top-100 translate-middle d-flex align-items-center">
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                    <a class="btn btn-square btn-primary mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="text-center p-4 mt-3">
+                                <h5 class="fw-bold mb-0">Full Name</h5>
+                                <small>Designation</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Team End -->
+
+
+        <!-- Newsletter Start -->
+        <div class="container newsletter mt-5 wow fadeIn" data-wow-delay="0.1s">
+            <div class="row justify-content-center">
+                <div class="col-lg-10 border rounded p-1">
+                    <div class="border rounded text-center p-1">
+                        <div class="bg-white rounded text-center p-5">
+                            <h4 class="mb-4">Subscribe Our <span class="text-primary text-uppercase">Newsletter</span></h4>
+                            <div class="position-relative mx-auto" style="max-width: 400px;">
+                                <input class="form-control w-100 py-3 ps-4 pe-5" type="tel" placeholder="Enter your phone number">
+                                <button type="button" class="btn btn-primary py-2 px-3 position-absolute top-0 end-0 mt-2 me-2">Submit</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Newsletter Start -->
+        
+
+        <!-- Shared footer -->
+<div data-shared-footer></div>
+
+
+                <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+        <!-- Floating Contact (Call & WhatsApp) -->
+        <div class="floating-contact-buttons">
+            <a href="tel:+919876543210" class="floating-btn btn-call" title="Call Us">
+                <i class="fa fa-phone-alt"></i>
+            </a>
+            <a href="https://wa.me/919876543210" target="_blank" class="floating-btn btn-whatsapp" title="WhatsApp Us">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    <!-- Offcanvas Sidebar Menu (Black & White Theme) -->
+    <div class="offcanvas offcanvas-end offcanvas-luxury p-3" tabindex="-1" id="sidebarMenu" aria-labelledby="sidebarMenuLabel">
+        <div class="offcanvas-header border-bottom border-secondary pb-3">
+            <div class="d-flex align-items-center">
+                <img src="img/Logo/Logo.jpg" alt="Logo" class="img-fluid rounded me-2" style="max-height: 40px;">
+                <h5 class="offcanvas-title text-white fw-bold m-0" id="sidebarMenuLabel">Sai Swastik</h5>
+            </div>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body pt-4 d-flex flex-column justify-content-between">
+            <div class="d-flex flex-column gap-2">
+                <a href="index.html" class="offcanvas-menu-link"><i class="fa fa-home me-2"></i> Home</a>
+                <a href="about.html" class="offcanvas-menu-link"><i class="fa fa-info-circle me-2"></i> About Us</a>
+                <a href="room.html" class="offcanvas-menu-link"><i class="fa fa-bed me-2"></i> Our Rooms</a>
+                <a href="service.html" class="offcanvas-menu-link"><i class="fa fa-concierge-bell me-2"></i> Services</a>
+                <a href="booking.html" class="offcanvas-menu-link"><i class="fa fa-calendar-check me-2"></i> Booking</a>
+                <a href="team.html" class="offcanvas-menu-link"><i class="fa fa-users me-2"></i> Our Team</a>
+                <a href="testimonial.html" class="offcanvas-menu-link"><i class="fa fa-comments me-2"></i> Testimonials</a>
+                <a href="contact.html" class="offcanvas-menu-link"><i class="fa fa-envelope me-2"></i> Contact Us</a>
+            </div>
+            <div class="pt-4 border-top border-secondary">
+                <p class="text-white-50 small mb-2"><i class="fa fa-phone-alt me-2 text-white"></i> +012 345 6789</p>
+                <p class="text-white-50 small mb-3"><i class="fa fa-envelope me-2 text-white"></i> info@example.com</p>
+                <a href="https://saiswastikpalace.pripgo.com/" target="_blank" class="btn btn-light w-100 fw-bold py-2">
+                    <i class="fa fa-bolt me-2"></i> Direct Booking
+                </a>
+            </div>
+        </div>
+    </div>
+<script src="js/navbar-loader.js" defer></script>
+<script src="js/footer-loader.js" defer></script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
